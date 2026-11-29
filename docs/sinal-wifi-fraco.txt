@@ -1,0 +1,15 @@
+Problema: O sinal do Wi-Fi está fraco ou cai com frequência
+
+Possíveis causas:
+- Distância grande entre o aparelho e o roteador
+- Paredes, portas e móveis bloqueando o sinal
+- Interferência de outros aparelhos, como micro-ondas e telefone sem fio
+- Muitas redes Wi-Fi de vizinhos na mesma frequência
+- Roteador mal posicionado, no chão ou dentro de um armário
+
+Como resolver:
+1. Aproxime-se do roteador e veja se o sinal melhora.
+2. Coloque o roteador em um lugar alto, central e sem obstáculos.
+3. Afaste o roteador de micro-ondas e outros aparelhos eletrônicos.
+4. Se o roteador tiver rede de 5 GHz, use-a quando estiver perto dele, pois é mais rápida. A de 2,4 GHz alcança mais longe.
+5. Se a casa for grande, considere um repetidor de sinal ou um sistema mesh.

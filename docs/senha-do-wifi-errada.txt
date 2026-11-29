@@ -1,0 +1,14 @@
+Problema: O Wi-Fi não aceita a senha ou diz que a senha está incorreta
+
+Possíveis causas:
+- Erro de digitação, como letra maiúscula no lugar de minúscula
+- A senha do Wi-Fi foi alterada
+- Confusão entre a senha do Wi-Fi e a senha de acesso ao painel do roteador
+- Rede antiga salva no computador com a senha desatualizada
+
+Como resolver:
+1. Digite a senha com calma e confira maiúsculas e minúsculas. Use a opção de mostrar a senha, se existir.
+2. Esqueça a rede salva no computador e conecte novamente.
+3. Procure a senha original na etiqueta colada embaixo ou atrás do roteador.
+4. Pergunte a quem administra a rede se a senha foi trocada.
+5. Se ninguém souber a senha, é possível restaurar o roteador pelo botão reset, mas isso apaga todas as configurações e deve ser o último recurso.

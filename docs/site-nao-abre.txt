@@ -1,0 +1,14 @@
+Problema: Só um site não abre, mas os outros funcionam normalmente
+
+Possíveis causas:
+- O site está fora do ar
+- Problema no cache ou nos cookies do navegador
+- Problema de DNS
+- O site está bloqueado na rede ou pelo provedor
+
+Como resolver:
+1. Teste o mesmo site em outro aparelho ou outra rede, como os dados móveis do celular, para saber se o problema é só seu.
+2. Procure em um site como downdetector.com.br se outras pessoas também estão com problema.
+3. Tente abrir o site em uma janela anônima do navegador.
+4. Limpe o cache e os cookies do navegador.
+5. Se for um problema de DNS, troque o DNS do computador para 8.8.8.8 e 8.8.4.4 (Google) ou 1.1.1.1 (Cloudflare).

@@ -1,0 +1,14 @@
+Problema: O computador não consegue conectar ao Wi-Fi
+
+Possíveis causas:
+- O Wi-Fi do computador está desligado
+- O roteador está travado
+- A senha foi digitada errada
+
+Como resolver:
+1. Verifique se o Wi-Fi está ligado no computador (ícone na barra de tarefas).
+2. Desligue o roteador da tomada, espere 30 segundos e ligue de novo.
+3. Esqueça a rede no computador e conecte de novo digitando a senha com cuidado.
+4. Se nada funcionar, aproxime-se do roteador e tente novamente.
+
+

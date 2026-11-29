@@ -1,0 +1,14 @@
+Problema: O computador aparece conectado ao Wi-Fi, mas nenhuma página abre
+
+Possíveis causas:
+- O roteador perdeu a conexão com o provedor de internet
+- Falha temporária no provedor
+- Problema de DNS
+- Roteador travado depois de muito tempo ligado
+
+Como resolver:
+1. Teste em outro aparelho (celular, por exemplo) para ver se o problema é só no computador.
+2. Desligue o roteador da tomada, espere 30 segundos e ligue de novo.
+3. Veja se a luz de internet (geralmente chamada WAN ou Internet) do roteador está acesa e sem cor vermelha.
+4. Desconecte do Wi-Fi e conecte novamente.
+5. Se nenhum aparelho acessa a internet, ligue para o provedor e pergunte se há instabilidade na sua região.

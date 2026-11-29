@@ -1,0 +1,14 @@
+Problema: O roteador está com uma luz vermelha acesa
+
+Possíveis causas:
+- O roteador não está recebendo sinal de internet do provedor
+- Cabo de internet solto ou danificado
+- Queda de serviço do provedor
+- Falha no equipamento do provedor, como o modem ou a fibra
+
+Como resolver:
+1. Verifique se o cabo que chega ao roteador está bem encaixado nas duas pontas.
+2. Desligue o roteador da tomada, espere 30 segundos e ligue de novo.
+3. Confira se o cabo não está dobrado, esmagado ou com a ponta quebrada.
+4. Espere alguns minutos, pois às vezes o roteador demora para reconectar.
+5. Se a luz continuar vermelha, ligue para o provedor e informe a cor da luz. Pode ser necessário um técnico.
